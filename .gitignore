@@ -1,0 +1,13 @@
+# KiCad autosave
+#auto_saved_files#
+_autosave-*.kicad_sch
+
+# Lock files
+*.lck
+
+# Backup
+*-backups/
+
+# Temporary
+*.bak
+*.tmpes

@@ -597,7 +597,7 @@
     },
     "net_format_name": "",
     "page_layout_descr_file": "",
-    "plot_directory": "",
+    "plot_directory": "/home/rapinsa-16/Documents/Rapinsa Arzika Ramadhan/Terkait IoTDev/KiCad/ESP-8266 shield/schematics/",
     "space_save_all_events": true,
     "spice_current_sheet_as_root": false,
     "spice_external_command": "spice \"%I\"",

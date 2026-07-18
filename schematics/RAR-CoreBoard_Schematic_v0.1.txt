@@ -1,0 +1,4 @@
+Plotted to '/home/rapinsa-16/Documents/Rapinsa Arzika Ramadhan/Terkait IoTDev/KiCad/ESP-8266 shield/schematics/ESP-8266 shield.pdf'.
+
+Info: Done.
+Info: Done.
